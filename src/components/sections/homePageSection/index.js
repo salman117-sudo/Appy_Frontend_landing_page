@@ -1,0 +1,7 @@
+export {default as HeroSection} from './heroSection'
+export {default as Service} from './serviceSection'
+export {default as Essential} from './essentialTool'
+export {default as Focus} from './focusTool'
+export {default as Success} from './successStories'
+export {default as Faqs} from './faqs'
+export {default as Services} from './bestServices'
